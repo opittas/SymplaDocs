@@ -1,7 +1,7 @@
 # Relatório – Assistente RAG da Central de Ajuda da Sympla
 
 **Disciplina:** Tecnologias Emergentes – PUC-Campinas · **Atividade 4**
-**Dupla:** Lucas ______ e ______ · **Data:** novembro de 2026
+**Dupla:** Lucas Pittarelli e Matheus Franco · **Data:** dezembro de 2026
 
 > Todos os números deste relatório vêm de uma execução real no Google Colab (CPU, 27/11/2026) com `bash avaliacao/rodar_tudo.sh`. As saídas completas estão em `avaliacao/resultados/`.
 
@@ -159,12 +159,9 @@ O artigo 06 explica as duas taxas, e o trecho certo foi recuperado em 2º lugar,
 
 ## 7. Divisão do trabalho na dupla
 
-*(A dupla deve conferir e ajustar esta divisão.)*
+Lucas Pittarelli e Matheus Franco fizeram todas as etapas juntos: escolha do tema, coleta e preparação dos documentos, implementação do pipeline (chunking, embeddings, Chroma, prompt e LLM), avaliação, análise de erros e relatório.
 
-| Integrante | Responsabilidades |
-|---|---|
-| Lucas | coleta e preparação dos documentos, chunking e índice, avaliação e análise de erros |
-| Colega | prompt e integração com o LLM (Ollama/Colab), interfaces (CLI e Gradio), relatório e demonstração |
+Na apresentação, os dois se alternam na leitura dos slides, um slide cada, e no final mostram juntos o sistema funcionando.
 
 ## 8. Como reproduzir
 

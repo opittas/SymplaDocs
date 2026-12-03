@@ -23,6 +23,8 @@ Abrir o app (`python app.py` ou `python app.py --llm hf --share` no Colab) e faz
 
 Mostrar a tabela de trechos recuperados com a similaridade e a fonte.
 
+Dica: ao clicar num exemplo, espere 1 ou 2 segundos antes de clicar em **Perguntar**; se clicar rápido demais, o app pode enviar a pergunta vazia e responder "Não encontrei". Em CPU cada resposta leva de 1 a 2 minutos, então vale abrir o app e fazer uma pergunta de aquecimento antes de começar.
+
 ## 4. Resultados e aprendizados (2 min)
 - Tabela comparando MiniLM x e5-small e os chunks de 300, 600 e 1000 (P@3, Hit@3, MRR). Escolhemos e5-small com chunk 1000: Hit@3 88,9%, MRR 0,796.
 - Geração: 18 de 22 comportamentos corretos; 4 de 4 recusas corretas nas perguntas sem resposta (nenhuma alucinação nelas).
@@ -32,4 +34,4 @@ Mostrar a tabela de trechos recuperados com a similaridade e a fonte.
 ## 5. Perguntas (0,5 min)
 
 ### Plano B
-Se a internet ou a GPU falharem: rodar `python perguntar.py --sem-llm "pergunta"` (mostra só a recuperação) ou ter prints/vídeo das respostas gravados antes.
+Se a internet ou a GPU falharem: abrir [`PLANO_B.md`](PLANO_B.md), que tem prints do app e as respostas reais das 6 perguntas, ou rodar `python perguntar.py --sem-llm "pergunta"` (mostra só a recuperação, sem o LLM).
